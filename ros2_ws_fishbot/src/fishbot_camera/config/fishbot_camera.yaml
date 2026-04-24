@@ -1,0 +1,9 @@
+/fishbot_camera:
+  ros__parameters:
+    face_detect: 0
+    framesize: 7
+    hmirror: 0
+    led_intensity: 48
+    quality: 8
+    use_sim_time: false
+    vflip: 1

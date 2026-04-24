@@ -1,0 +1,7 @@
+builtin_interfaces/Time stamp
+
+float32 linear_velocity_mps
+float32 angular_velocity_radps
+float32 left_wheel_angular_velocity_radps
+float32 right_wheel_angular_velocity_radps
+bool command_stale
